@@ -2,7 +2,7 @@
 
 Coursework/internship mock dashboard demonstrating how common **GDPR** (Articles 6, 7, 17, 32) and **HIPAA** privacy/security concepts map to concrete application controls.
 
-> **Scope & attribution note:** Mock demonstration using synthetic data (`data/synthetic_records.json`) and a local SQLite database. Not intended for real patient or personal data. Implementation includes assisted prototyping.
+> **Scope note:** Mock demonstration using synthetic data (`data/synthetic_records.json`) and a local SQLite database. Not intended for real patient or personal data.
 
 ## Controls Modeled
 
