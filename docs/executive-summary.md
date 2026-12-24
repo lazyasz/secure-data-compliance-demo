@@ -1,8 +1,8 @@
 # SecureData Compliance Framework: Executive Summary & Threat Model
 
-**Author**: Antigravity AI Coding Assistant  
+**Author**: Dhruv Sakhare (project documentation)  
 **Date**: July 2026  
-**Status**: Ready for Production Showcase
+**Status**: Coursework / Mock Demo
 
 ---
 
@@ -90,13 +90,13 @@ This matrix maps regulatory clauses to their active implementation details:
 
 | Regulation | Section/Article | Requirement Summary | Technical Framework Control | File References |
 | :--- | :--- | :--- | :--- | :--- |
-| **GDPR** | Article 6 & 7 | Processing requires lawful basis and verifiable consent. | Consent Registry checks block Analyst access to diagnosis if consent is denied. | [main.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/main.py#L182-L200) |
-| **GDPR** | Article 17 | Right to Erasure ("Right to be Forgotten"). | Deletes patient records, wipes consent associations, and logs the GDPR erasure action. | [main.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/main.py#L318-L368) |
-| **GDPR** | Article 32 | Technical and organizational measures to ensure security. | Symmetric AES-256 field-level encryption for sensitive database storage columns. | [encryption.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/encryption.py#L10-L40) |
-| **HIPAA** | §164.308(a)(7) | Data Backup & Disaster Recovery. | Local SQLite database files representing lightweight datalakes can be snapshotted. | [database.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/database.py#L5-L10) |
-| **HIPAA** | §164.312(a)(2)(iv) | Encryption and Decryption specifications. | Symmetric field-level encryption (at-rest) and HTTPS configuration capability (in-transit). | [encryption.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/encryption.py#L10-L40) |
-| **HIPAA** | §164.312(b) | Audit Controls: record and examine access activity. | Write/read actions logged in SQL table with operator, timestamp, action type, and status. | [models.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/models.py#L42-L55) |
-| **HIPAA** | §164.502(d) | De-identification of Protected Health Information (PHI). | Redacts patient names, SSNs, phone numbers, birth dates, and rounds financial columns. | [encryption.py](file:///C:/Users/dhruv/.gemini/antigravity-ide/scratch/securedata-compliance-framework/backend/encryption.py#L42-L100) |
+| **GDPR** | Article 6 & 7 | Processing requires lawful basis and verifiable consent. | Consent Registry checks block Analyst access to diagnosis if consent is denied. | [main.py](../backend/main.py#L182-L200) |
+| **GDPR** | Article 17 | Right to Erasure ("Right to be Forgotten"). | Deletes patient records, wipes consent associations, and logs the GDPR erasure action. | [main.py](../backend/main.py#L318-L368) |
+| **GDPR** | Article 32 | Technical and organizational measures to ensure security. | Symmetric AES-256 field-level encryption for sensitive database storage columns. | [encryption.py](../backend/encryption.py#L10-L40) |
+| **HIPAA** | §164.308(a)(7) | Data Backup & Disaster Recovery. | Local SQLite database files representing lightweight datalakes can be snapshotted. | [database.py](../backend/database.py#L5-L10) |
+| **HIPAA** | §164.312(a)(2)(iv) | Encryption and Decryption specifications. | Symmetric field-level encryption (at-rest) and HTTPS configuration capability (in-transit). | [encryption.py](../backend/encryption.py#L10-L40) |
+| **HIPAA** | §164.312(b) | Audit Controls: record and examine access activity. | Write/read actions logged in SQL table with operator, timestamp, action type, and status. | [models.py](../backend/models.py#L42-L55) |
+| **HIPAA** | §164.502(d) | De-identification of Protected Health Information (PHI). | Redacts patient names, SSNs, phone numbers, birth dates, and rounds financial columns. | [encryption.py](../backend/encryption.py#L42-L100) |
 
 ---
 
